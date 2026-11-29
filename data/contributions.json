@@ -1,12 +1,12 @@
 {
   "username": "Manixhor",
-  "generated_at": "2026-11-28T23:51:42Z",
+  "generated_at": "2026-11-29T10:48:13Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 775,
-  "active_days": 142,
+  "total_contributions": 754,
+  "active_days": 136,
   "avg_per_active_day": 5.5,
   "current_streak": {
     "length": 0,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 25
+      "total": 4
     },
     {
       "month": "2025-12",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 6
-    },
-    {
-      "date": "2025-11-24",
-      "count": 3
-    },
-    {
-      "date": "2025-11-25",
-      "count": 3
-    },
-    {
-      "date": "2025-11-26",
-      "count": 3
-    },
-    {
-      "date": "2025-11-27",
-      "count": 3
-    },
-    {
-      "date": "2025-11-28",
-      "count": 3
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 4
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
